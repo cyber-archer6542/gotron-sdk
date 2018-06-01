@@ -10,14 +10,14 @@ import (
 
 func main() {
 	grpcAddress := flag.String("grpcAddress", "",
-		"gRPC address: localhost:50051")
+		"gRPC address: <IP:port> example: -grpcAddress localhost:50051")
 
 	address := flag.String("address", "",
-		"address: TH4MqfHpmKFpdtvPaeYufXHiPyxLvmJWP6")
+		"address: <account address>")
 
 	flag.Parse()
 
-	if strings.EqualFold("", *address) && len(*address) == 0 {
+	if (strings.EqualFold("", *address) && len(*address) == 0) || (strings.EqualFold("", *grpcAddress) && len(*grpcAddress) == 0) {
 		log.Fatalln("./get-asset-issue-by-account -grpcAddress localhost" +
 			":50051 -address TH4MqfHpmKFpdtvPaeYufXHiPyxLvmJWP6")
 	}
