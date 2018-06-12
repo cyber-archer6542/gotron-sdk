@@ -9,7 +9,7 @@ import (
 )
 
 func main() {
-	grpcAddress := flag.String("grpcAddress", "39.106.178.126:50051",
+	grpcAddress := flag.String("grpcAddress", "",
 		"gRPC address: <IP:port> example: -grpcAddress localhost:50051")
 
 	num := flag.Int64("number", 0,
