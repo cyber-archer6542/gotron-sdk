@@ -73,7 +73,6 @@ func srSub() []*cobra.Command {
 			result["totalCount"] = len(list.Witnesses)
 			result["filterCount"] = len(wList)
 			result["witnesses"] = wList
-			fmt.Println(result)
 			asJSON, _ := json.Marshal(result)
 			fmt.Println(common.JSONPrettyFormat(string(asJSON)))
 			return nil
